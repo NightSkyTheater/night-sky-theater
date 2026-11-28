@@ -533,6 +533,17 @@ export const ALBUMS = [
     tracks: [
       { n: 1, title: "마음이나 처지가 슬프고 괴로워", mood: "딛는 발걸음마다 서럽고 서러워\n어디서부터 어긋나 이토록 지독한 가시밭길인가" }
     ]
+  },
+              {
+    id: 37,
+    title: "내어줄 것이 오직 뜨거운 마음뿐이라",
+    cover: "https://storage.googleapis.com/srd-production-app-data/20261031084420188_%EB%82%B4%EC%96%B4%EC%A4%84-%EA%B2%83%EC%9D%B4-%EC%98%A4%EC%A7%81-%EB%9C%A8%EA%B1%B0%EC%9A%B4-%EB%A7%88%EC%9D%8C%EB%BF%90%EC%9D%B4%EB%9D%BC_thumb.jpg",
+    year: "2026",
+    color: "#10101a",
+    desc: "순수한 온도로 건네는 묵직하고 솔직한 사랑의 고백",
+    tracks: [
+      { n: 1, title: "내어줄 것이 오직 뜨거운 마음뿐이라", mood: "내어줄 것이 오직 뜨거운 마음뿐이라\n너에게 타올라 뜨겁게 일렁이고 있어" }
+    ]
   }
 ];
 
@@ -637,11 +648,11 @@ export const PLATFORMS = [
 
 // ── 발매 일정 & 뉴스 ─────────────────────────────
 export const RELEASE_SCHEDULE = [
-  { tag:"정규", tagC:"#ff8b94", date:"26.10.12", title:"'우리들의 푸른빛' 발매" },
-  { tag:"싱글", tagC:"#a8e6cf", date:"26.10.28", title:"'너에게 나는 왜 사랑이 아니었을까' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.11.09", title:"'선택할 수 있는 건 하나도 없는데' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.11.16", title:"'미완의 수식들로 얼룩진 청춘' 발매" },
-  { tag:"예정", tagC:"#ffcc44", date:"26.11.23", title:"'마음이나 처지가 슬프고 괴로워' 발매" },
+  { tag:"싱글", tagC:"#a8e6cf", date:"26.11.23", title:"'마음이나 처지가 슬프고 괴로워' 발매" },
+  { tag:"싱글", tagC:"#a8e6cf", date:"26.11.30", title:"'내어줄 것이 오직 뜨거운 마음뿐이라' 발매" },
+  { tag:"싱글", tagC:"#a8e6cf", date:"26.12.07", title:"'낭만의 계절이 왔어요' 발매" },
 ];
 
 export const NEWS_ITEMS = [

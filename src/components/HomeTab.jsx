@@ -354,8 +354,8 @@ export default function HomeTab({
 
         <SectionTitle
           kicker="LATEST RELEASE"
-          title="마음이나 처지가 슬프고 괴로워"
-          body="가장 어둡고 처절한 자리에 서서도 삶을 포기하지 않는 청춘의 꿋꿋함"
+          title="내어줄 것이 오직 뜨거운 마음뿐이라"
+          body="순수한 온도로 건네는 묵직하고 솔직한 사랑의 고백"
         />
 
         <div className="latest-layout">
