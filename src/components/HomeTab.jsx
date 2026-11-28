@@ -17,7 +17,7 @@ import { SectionTitle, formatCompact } from "./Common";
 const HERO_IMAGE = "/img/homebg.png";
 
 const RELEASE_DATE =
-  new Date("2026-11-23T12:00:00+09:00");
+  new Date("2026-11-30T12:00:00+09:00");
 
 /*
   추천 앨범
