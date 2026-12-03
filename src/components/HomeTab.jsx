@@ -17,7 +17,7 @@ import { SectionTitle, formatCompact } from "./Common";
 const HERO_IMAGE = "/img/homebg.png";
 
 const RELEASE_DATE =
-  new Date("2026-11-30T12:00:00+09:00");
+  new Date("2026-12-07T18:00:00+09:00");
 
 /*
   추천 앨범
@@ -354,8 +354,8 @@ export default function HomeTab({
 
         <SectionTitle
           kicker="LATEST RELEASE"
-          title="내어줄 것이 오직 뜨거운 마음뿐이라"
-          body="순수한 온도로 건네는 묵직하고 솔직한 사랑의 고백"
+          title="낭만의 계절이 왔어요"
+          body="낭만과 고요, 적막의 세 가지 겨울 온도로 봄을 기다리는 이들에게 온기와 위로를 전하는 겨울 앨범"
         />
 
         <div className="latest-layout">
