@@ -17,7 +17,7 @@ import { SectionTitle, formatCompact } from "./Common";
 const HERO_IMAGE = "/img/homebg.png";
 
 const RELEASE_DATE =
-  new Date("2026-12-07T18:00:00+09:00");
+  new Date("2026-12-14T12:00:00+09:00");
 
 /*
   추천 앨범
@@ -25,7 +25,7 @@ const RELEASE_DATE =
 */
 
 const FEATURED_ALBUM_IDS = [
-  2,
+  37,
   3,
   5,
   10,
@@ -34,7 +34,7 @@ const FEATURED_ALBUM_IDS = [
   14,
   17,
   19,
-  20,
+  39,
   21,
   25,
   29,
@@ -354,8 +354,8 @@ export default function HomeTab({
 
         <SectionTitle
           kicker="LATEST RELEASE"
-          title="낭만의 계절이 왔어요"
-          body="낭만과 고요, 적막의 세 가지 겨울 온도로 봄을 기다리는 이들에게 온기와 위로를 전하는 겨울 앨범"
+          title="이미 사랑은 여기 있으니"
+          body="멀리 헤맬 것 없이 지금 가장 가까운 일상에 이미 피어난 진짜 사랑의 소중함."
         />
 
         <div className="latest-layout">
