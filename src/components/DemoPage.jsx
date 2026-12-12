@@ -52,6 +52,11 @@ const DEMOS = {
     artist: "밤하늘극장",
     file: "/music/270124.wav",
   },
+        "270201": {
+    title: "연초록 잎",
+    artist: "밤하늘극장",
+    file: "/music/270201.wav",
+  },
 };
 
 export default function DemoPage() {
