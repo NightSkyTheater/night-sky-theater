@@ -57,6 +57,11 @@ const DEMOS = {
     artist: "밤하늘극장",
     file: "/music/270201.wav",
   },
+        "270215": {
+    title: "푸르단 말은 너무 가벼워서",
+    artist: "밤하늘극장",
+    file: "/music/270215.wav",
+  },
 };
 
 export default function DemoPage() {
