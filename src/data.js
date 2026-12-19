@@ -568,6 +568,18 @@ export const ALBUMS = [
     tracks: [
       { n: 1, title: "이미 사랑은 여기 있으니", mood: "영원을 구하러 먼 길을 떠나지만, 그건 찰나의 틈에 깃들어 있는 것\n먼 곳을 헤매지 않아도 돼요, 이미 사랑은 여기 있으니" }
     ]
+  },
+              {
+    id: 40,
+    title: "Where is Santa",
+    cover: "https://storage.googleapis.com/srd-production-app-data/1795261274166432_Where-is-Santa_thumb.jpg",
+    year: "2026",
+    color: "#10101a",
+    desc: "버텨낸 어른들에게 서로 곁에서 쉬어갈 온기를 건네는 이야기.",
+    tracks: [
+      { n: 1, title: "Where is Santa", mood: "Where is Santa? Tell me please, Is he somewhere on his way?\nI can wait a little more Just a little time with me." },
+      { n: 2, title: "Just Share the Love This Christmas", mood: "Let's love each other, Let's be happy together\nForget the rush and the fuss, just share the love this Christmas" }
+    ]
   }
 ];
 
@@ -672,11 +684,11 @@ export const PLATFORMS = [
 
 // ── 발매 일정 & 뉴스 ─────────────────────────────
 export const RELEASE_SCHEDULE = [
-  { tag:"싱글", tagC:"#a8e6cf", date:"26.11.16", title:"'미완의 수식들로 얼룩진 청춘' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.11.23", title:"'마음이나 처지가 슬프고 괴로워' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.11.30", title:"'내어줄 것이 오직 뜨거운 마음뿐이라' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.07", title:"'낭만의 계절이 왔어요' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.14", title:"'이미 사랑은 여기 있으니' 발매" },
+  { tag:"싱글", tagC:"#a8e6cf", date:"26.12.22", title:"'Where is Santa' 발매" },
 ];
 
 export const NEWS_ITEMS = [
