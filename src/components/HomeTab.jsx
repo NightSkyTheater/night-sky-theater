@@ -17,7 +17,7 @@ import { SectionTitle, formatCompact } from "./Common";
 const HERO_IMAGE = "/img/homebg.png";
 
 const RELEASE_DATE =
-  new Date("2026-12-22T12:00:00+09:00");
+  new Date("2027-01-01T12:00:00+09:00");
 
 /*
   추천 앨범
@@ -354,8 +354,8 @@ export default function HomeTab({
 
         <SectionTitle
           kicker="LATEST RELEASE"
-          title="Where is Santa"
-          body="버텨낸 어른들에게 서로 곁에서 쉬어갈 온기를 건네는 이야기."
+          title="불안은 어쩌면 잘 살고 싶다는 마음이겠지"
+          body="불안 속에서도 오늘을 견디는 걸음 자체가 곧 답이 된다는 위로의 곡."
         />
 
         <div className="latest-layout">

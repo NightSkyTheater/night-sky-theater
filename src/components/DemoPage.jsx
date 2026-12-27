@@ -62,6 +62,11 @@ const DEMOS = {
     artist: "밤하늘극장",
     file: "/music/270215.wav",
   },
+  "270222": {
+    title: "추하고도 아름다운 것",
+    artist: "밤하늘극장",
+    file: "/music/270222.wav",
+  },
 };
 
 export default function DemoPage() {

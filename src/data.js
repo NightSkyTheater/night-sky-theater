@@ -580,6 +580,17 @@ export const ALBUMS = [
       { n: 1, title: "Where is Santa", mood: "Where is Santa? Tell me please, Is he somewhere on his way?\nI can wait a little more Just a little time with me." },
       { n: 2, title: "Just Share the Love This Christmas", mood: "Let's love each other, Let's be happy together\nForget the rush and the fuss, just share the love this Christmas" }
     ]
+  },
+       {
+    id: 41,
+    title: "불안은 어쩌면 잘 살고 싶다는 마음이겠지",
+    cover: "https://storage.googleapis.com/srd-production-app-data/1796370862872717_%EB%B6%88%EC%95%88%EC%9D%80-%EC%96%B4%EC%A9%8C%EB%A9%B4-%EC%9E%98-%EC%82%B4%EA%B3%A0-%EC%8B%B6%EB%8B%A4%EB%8A%94-%EB%A7%88%EC%9D%8C%EC%9D%B4%EA%B2%A0%EC%A7%80_thumb.jpg",
+    year: "2026",
+    color: "#10101a",
+    desc: "불안 속에서도 오늘을 견디는 걸음 자체가 곧 답이 된다는 위로의 곡.",
+    tracks: [
+      { n: 1, title: "불안은 어쩌면 잘 살고 싶다는 마음이겠지", mood: "불안은 어쩌면 잘 살고 싶다는 마음이겠지\n이 불안이 나를 더 멀리 데려가줬으면 해" }
+    ]
   }
 ];
 
@@ -684,11 +695,11 @@ export const PLATFORMS = [
 
 // ── 발매 일정 & 뉴스 ─────────────────────────────
 export const RELEASE_SCHEDULE = [
-  { tag:"싱글", tagC:"#a8e6cf", date:"26.11.23", title:"'마음이나 처지가 슬프고 괴로워' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.11.30", title:"'내어줄 것이 오직 뜨거운 마음뿐이라' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.07", title:"'낭만의 계절이 왔어요' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.14", title:"'이미 사랑은 여기 있으니' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.22", title:"'Where is Santa' 발매" },
+  { tag:"싱글", tagC:"#a8e6cf", date:"27.01.01", title:"'불안은 어쩌면 잘 살고 싶다는 마음이겠지' 발매" },
 ];
 
 export const NEWS_ITEMS = [
