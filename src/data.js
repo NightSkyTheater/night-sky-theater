@@ -591,6 +591,17 @@ export const ALBUMS = [
     tracks: [
       { n: 1, title: "불안은 어쩌면 잘 살고 싶다는 마음이겠지", mood: "불안은 어쩌면 잘 살고 싶다는 마음이겠지\n이 불안이 나를 더 멀리 데려가줬으면 해" }
     ]
+  },
+         {
+    id: 42,
+    title: "오늘은 그냥 좀 지면 어때",
+        cover: "/covers/A42.jpg",
+    year: "2026",
+    color: "#10101a",
+    desc: "서로의 슬픔을 헤아리며 기꺼이 한 걸음 물러나는 다정한 양보.",
+    tracks: [
+      { n: 1, title: "오늘은 그냥 좀 지면 어때", mood: "오늘은 그냥 좀 지면 어때, 그냥 내가 한 걸음 물러날게\n옳고 그름은 내려두고 서로를 조금 봐주면서" }
+    ]
   }
 ];
 
@@ -695,11 +706,11 @@ export const PLATFORMS = [
 
 // ── 발매 일정 & 뉴스 ─────────────────────────────
 export const RELEASE_SCHEDULE = [
-  { tag:"싱글", tagC:"#a8e6cf", date:"26.11.30", title:"'내어줄 것이 오직 뜨거운 마음뿐이라' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.07", title:"'낭만의 계절이 왔어요' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.14", title:"'이미 사랑은 여기 있으니' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"26.12.22", title:"'Where is Santa' 발매" },
   { tag:"싱글", tagC:"#a8e6cf", date:"27.01.01", title:"'불안은 어쩌면 잘 살고 싶다는 마음이겠지' 발매" },
+  { tag:"싱글", tagC:"#a8e6cf", date:"27.01.08", title:"'오늘은 그냥 좀 지면 어때' 발매" },
 ];
 
 export const NEWS_ITEMS = [
