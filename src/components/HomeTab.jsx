@@ -17,7 +17,7 @@ import { SectionTitle, formatCompact } from "./Common";
 const HERO_IMAGE = "/img/homebg.png";
 
 const RELEASE_DATE =
-  new Date("2027-01-01T12:00:00+09:00");
+  new Date("2027-01-08T12:00:00+09:00");
 
 /*
   추천 앨범
@@ -354,8 +354,8 @@ export default function HomeTab({
 
         <SectionTitle
           kicker="LATEST RELEASE"
-          title="불안은 어쩌면 잘 살고 싶다는 마음이겠지"
-          body="불안 속에서도 오늘을 견디는 걸음 자체가 곧 답이 된다는 위로의 곡."
+          title="오늘은 그냥 좀 지면 어때"
+          body="서로의 슬픔을 헤아리며 기꺼이 한 걸음 물러나는 다정한 양보."
         />
 
         <div className="latest-layout">
