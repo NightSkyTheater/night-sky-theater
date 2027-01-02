@@ -585,7 +585,7 @@ export const ALBUMS = [
     id: 41,
     title: "불안은 어쩌면 잘 살고 싶다는 마음이겠지",
     cover: "https://storage.googleapis.com/srd-production-app-data/1796370862872717_%EB%B6%88%EC%95%88%EC%9D%80-%EC%96%B4%EC%A9%8C%EB%A9%B4-%EC%9E%98-%EC%82%B4%EA%B3%A0-%EC%8B%B6%EB%8B%A4%EB%8A%94-%EB%A7%88%EC%9D%8C%EC%9D%B4%EA%B2%A0%EC%A7%80_thumb.jpg",
-    year: "2026",
+    year: "2027",
     color: "#10101a",
     desc: "불안 속에서도 오늘을 견디는 걸음 자체가 곧 답이 된다는 위로의 곡.",
     tracks: [
@@ -596,7 +596,7 @@ export const ALBUMS = [
     id: 42,
     title: "오늘은 그냥 좀 지면 어때",
         cover: "/covers/A42.jpg",
-    year: "2026",
+    year: "2027",
     color: "#10101a",
     desc: "서로의 슬픔을 헤아리며 기꺼이 한 걸음 물러나는 다정한 양보.",
     tracks: [
